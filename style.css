@@ -1,0 +1,118 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+:root{
+    --cor-destaque: #50009c;
+    --cor-clara: white;
+    --cor-secundaria: #9c009a;
+    --cor-tercearia: #01009c;
+    --fonte-principal: "Nunito", sans-serif;
+    --fonte-titulo: "Bungee", sans-serif;
+    --espaco-padrao: 12px
+}
+html {
+  scroll-behavior: smooth;
+}
+
+p{
+    font-family: var(--fonte-principal);
+}
+
+header{
+    padding-bottom: 10px;
+    background-color: var(--cor-destaque);
+    border-radius: 4px 4px 0 0;
+}
+
+header a{
+    margin: auto;
+    color: var(--cor-clara);
+    text-decoration: none;
+    padding: 12px 20px; 
+    border-radius: 4px;
+    background-color: transparent;
+    transition: background-color 0.4s ease;
+}
+
+header a:hover{
+    background-color: var(--cor-tercearia);
+}
+
+h1{
+    color: var(--cor-clara);
+}
+
+li{
+    display: inline-block;
+    padding: var(--espaco-padrao);
+    text-decoration: dotted;
+}
+
+#sobre{
+    background-color: var(--cor-tercearia);
+    border-radius: 0 0 4px 4px;
+}
+
+img{
+    display: inline-block;
+    width: 250px;
+    vertical-align: middle;
+    padding: var(--espaco-padrao);
+}
+
+#projetos{
+    text-align: center;
+}
+
+#sobre p{
+    display: inline-block;
+    width: 750px;
+    text-align: center;
+    vertical-align: middle;
+    padding: var(--espaco-padrao);
+    color: white;
+}
+
+
+.card-projeto{
+    display: inline-block;
+    text-align: center;
+    border: 1px solid var(--cor-destaque);
+    background-color: var(--cor-secundaria);
+    border-radius: 4px;
+    padding: var(--espaco-padrao);
+    width: 170px;
+    margin: var(--espaco-padrao);
+}
+
+.card-projeto:nth-of-type(2){
+    border-color: var(--cor-tercearia);
+}
+
+.card-projeto:hover{
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.4);
+    border-color: var(--cor-secundaria);
+    padding: 16px;
+}
+
+.card-projeto:hover img{
+    border-radius: 8px;
+}
+
+.card-projeto img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.title {
+    font-family: var(--fonte-titulo);
+    text-align: center;
+}
+
+small{
+    color: #006400;
+}
